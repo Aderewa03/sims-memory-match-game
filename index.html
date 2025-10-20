@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="sims4-favicon.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <h1>💚 The Sims Memory Match 💚</h1>
+    <h2>Errors: <span id="errors">0</span></h2>
+    <h3>Time: <span id="timer">0</span> sec</h3>
+
+
+    <div id="board"></div>
+
+    <!-- Completion Popup -->
+    <div id="completion-popup" class="popup">
+        <div class="popup-content">
+            <h2>💚 You Did It! 💚</h2>
+            <p>You matched all the Sims cards!</p>
+            <button id="play-again">Play Again</button>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
